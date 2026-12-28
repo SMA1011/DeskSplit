@@ -2,7 +2,7 @@
 
 Calculate recruiter commissions, compare two offers and agree on a partner split. Run the free calculator offline without creating an account.
 
-[**Download DeskSplit (ZIP)**](https://github.com/SMA1011/DeskSplit/archive/refs/heads/main.zip) · [Try DeskSplit online](https://desksplit.dapperspice4097.chatgpt.site/) · [See the Agency Kit demo](https://desksplit.dapperspice4097.chatgpt.site/agency?sample=10#demo)
+[**Download DeskSplit (ZIP)**](https://desksplit.dapperspice4097.chatgpt.site/api/github-zip) · [Try DeskSplit online](https://desksplit.dapperspice4097.chatgpt.site/?src=github) · [See the Agency Kit demo](https://desksplit.dapperspice4097.chatgpt.site/agency?src=github&sample=10#demo)
 
 ## Run the app
 
@@ -24,6 +24,8 @@ Use the example salary of $100,000, a placement fee of 15%, a partner share of 3
 The difference is **$450 per placement**. The goal planner shows how many placements you need for a monthly target. The partner worksheet lets you print fee splits and responsibilities without disclosing salary or internal commission rates. The guide includes a downloadable practice exercise with an answer key.
 
 ## Privacy and scope
+
+The download button above goes through DeskSplit to GitHub. DeskSplit counts download link activations by day without storing visitor identifiers. Use **Code → Download ZIP** to go directly through GitHub.
 
 The offline calculator runs locally with no tracking. Copy or print results before leaving a tool. Deal links include the numbers you enter and can appear in browser history. Share only with people you trust. Shared links open the hosted calculator. The online video and Agency Kit demo also require internet access.
 
